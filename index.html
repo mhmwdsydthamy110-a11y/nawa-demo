@@ -2,140 +2,175 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>نَوى — سيارات كهربائية</title>
-<meta name="description" content="نَوى: علامة سيارات كهربائية. سكونٌ يتحرّك.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نَوى — سيارات</title>
+<meta name="description" content="نَوى: علامة سيارات. تصميم هادئ، نسب دقيقة، وضوء قليل. مفهوم ٢٠٢٦.">
 <meta name="theme-color" content="#07080a">
-<link rel="preload" href="./fonts/amiri-700-3.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="./fonts/plex-400-4.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="data:,">
+<meta property="og:title" content="نَوى — سيارات">
+<meta property="og:description" content="تصميم هادئ، نسب دقيقة، وضوء قليل.">
+<link rel="preload" as="image" href="./img/w-p261985.jpg" media="(min-width:821px)">
+<link rel="preload" as="image" href="./img/hero-m.jpg" media="(max-width:820px)">
+<link rel="preload" as="font" type="font/woff2" href="./fonts/amiri-700-3.woff2" crossorigin>
 <link rel="stylesheet" href="./styles.css">
+<script>document.documentElement.className+=' js';</script>
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-<div class="vignette" aria-hidden="true"></div>
-<canvas id="stage" aria-hidden="true"></canvas>
+<div class="bar" aria-hidden="true"><i id="bar"></i></div>
 
-<header class="topbar">
-  <a class="mark" href="#top" aria-label="نَوى">نَوى</a>
-  <div class="progress"><i id="bar"></i></div>
-  <nav class="topnav" aria-label="أقسام">
-    <a href="#gt">GT</a>
-    <a href="#terra">تيرّا</a>
-    <a href="#order">الطلب</a>
+<header class="top" id="topbar">
+  <a class="mark" href="#hero">نَوى</a>
+  <nav class="nav" aria-label="أقسام">
+    <a href="#gt">الفئة</a>
+    <a href="#tafasil">التفاصيل</a>
+    <a href="#alwan">الألوان</a>
+    <a href="#talab">تجربة</a>
   </nav>
 </header>
 
-<main id="top">
+<main>
 
-  <section class="sec hero" id="hero">
-    <div class="wrap">
-      <p class="eyebrow reveal">سيارات كهربائية · الرياض</p>
-      <h1 class="wordmark reveal">نَوى</h1>
-      <p class="lede reveal">سكونٌ يتحرّك.</p>
-    </div>
-    <div class="hint reveal" aria-hidden="true"><span>انزل</span><i></i></div>
-  </section>
+<!-- 01 · الغلاف -->
+<section class="hero" id="hero">
+  <figure class="herofig plx" data-plx="60">
+    <picture>
+      <source media="(max-width:820px)" srcset="./img/hero-m.jpg">
+      <img src="./img/w-p261985.jpg" alt="سيارة سوداء في استوديو مظلم، إضاءة جانبية واحدة" width="1429" height="804" fetchpriority="high">
+    </picture>
+  </figure>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <p class="eyebrow rv">مفهوم ٢٠٢٦</p>
+    <h1 class="wordmark rv">نَوى</h1>
+    <p class="lede rv">سيارةٌ تُروى في الضوء القليل.<br>خطٌّ واحد يبدأ من المصباح ولا ينقطع.</p>
+    <a class="cue rv" href="#bayaan"><span>انزل</span><i aria-hidden="true"></i></a>
+  </div>
+</section>
 
-  <section class="sec manifesto" id="manifesto">
-    <div class="wrap narrow">
-      <p class="big reveal">الطريق يستحقّ سيارةً تُشبه هدوءه.</p>
-      <p class="body reveal">بلا ضجيج، بلا تعقيد. قوّة تتحرّك بسلاسة، وخطٌّ واحد يمتدّ من المصباح إلى المؤخّرة. صُنعت نَوى لتُرى قبل أن تُسمع.</p>
+<!-- 02 · بيان -->
+<section class="bayaan" id="bayaan">
+  <div class="wrap">
+    <p class="kicker rv">البيان</p>
+    <p class="statement rv">لا نصنع سيارةً لتُرى، بل لتُشعَر. كلُّ خطٍّ في <em>نَوى</em> يخدم النسبة، وكلُّ نسبةٍ تخدم الطريق.</p>
+    <div class="cols rv">
+      <div><h3>الهدوء</h3><p>لا زوائد، لا زخرفة. ما يبقى هو الضوء على المعدن.</p></div>
+      <div><h3>النسب</h3><p>قاعدةٌ عريضة، قمرةٌ منخفضة، ومؤخّرةٌ تسحب السيارة إلى الأمام.</p></div>
+      <div><h3>اليد</h3><p>كل سطحٍ يُلمس يُصمَّم أولاً على الورق، ثم يُقطَع بيد.</p></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec model" id="gt">
-    <div class="wrap">
-      <p class="kicker reveal">الموديل الأول</p>
-      <h2 class="modelname reveal">نَوى <span>GT</span></h2>
-      <p class="body reveal">غراند تورير كهربائي. مقعدان، سقف منخفض، ومقصورة تُشبه غرفةً هادئة. تسارعٌ هادئ لا يصرخ، ومدى يكفي لرحلةٍ طويلة بلا توقّف.</p>
-      <dl class="specs reveal">
-        <div><dt>0–100 كم/س</dt><dd><b>3.1</b><i>ثانية</i></dd></div>
-        <div><dt>المدى</dt><dd><b>610</b><i>كم</i></dd></div>
-        <div><dt>القدرة</dt><dd><b>480</b><i>كيلوواط</i></dd></div>
-        <div><dt>الشحن 10–80%</dt><dd><b>18</b><i>دقيقة</i></dd></div>
-      </dl>
-    </div>
-  </section>
+<!-- 03 · الفئة الأولى -->
+<section class="photo" id="gt">
+  <figure class="plx" data-plx="80">
+    <picture>
+      <source media="(max-width:820px)" srcset="./img/m-p31375043.jpg">
+      <img src="./img/w-p31375043.jpg" alt="مؤخّرة سيارة في الليل، ضوء أحمر على المعدن" width="875" height="1313" loading="lazy">
+    </picture>
+  </figure>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="copy">
+    <p class="kicker rv">الفئة الأولى</p>
+    <h2 class="title rv">نَوى <em>جي تي</em></h2>
+    <p class="para rv">محرّكٌ في المنتصف، قمرةٌ تُطوى حول السائق، ومسافةٌ قصيرة بين قدمك والطريق. الشكل كله مشدودٌ نحو الأمام، كأنه بدأ يتحرّك قبل أن تدير المفتاح.</p>
+    <dl class="specs rv">
+      <div><dt>المحرّك</dt><dd>V8 · ٤٫٠ لتر</dd></div>
+      <div><dt>القوّة</dt><dd>٦٤٠ حصان</dd></div>
+      <div><dt>٠–١٠٠</dt><dd>٣٫٢ ثانية</dd></div>
+      <div><dt>الدفع</dt><dd>خلفي</dd></div>
+    </dl>
+  </div>
+</section>
 
-  <section class="sec detail" id="detail">
-    <div class="wrap">
-      <p class="kicker reveal">تفاصيل</p>
-      <h2 class="small reveal">ثلاث لمسات تُعرّف السيارة</h2>
-      <ul class="rows">
-        <li class="reveal"><span class="n">01</span><span class="t">خطّ الكتف</span><span class="d">حرفٌ واحد يمتدّ على الجنب كاملًا، ويحمل الضوء في النهار.</span></li>
-        <li class="reveal"><span class="n">02</span><span class="t">المصابيح</span><span class="d">شريط واحد بعرض المقدّمة، يُضيء بتدرّج لا وميض.</span></li>
-        <li class="reveal"><span class="n">03</span><span class="t">الجنوط</span><span class="d">خمسة أذرع مزدوجة، خفيفة، تُبرز حجم الإطار.</span></li>
-      </ul>
+<!-- 04 · التفاصيل -->
+<section class="tafasil" id="tafasil">
+  <div class="wrap">
+    <p class="kicker rv">التفاصيل</p>
+    <h2 class="head rv">ثلاث لقطات<br>تُختصر فيها السيارة.</h2>
+    <div class="grid3">
+      <figure class="card rv">
+        <div class="shot"><picture>
+          <img src="./img/det-1.jpg" alt="لقطة قريبة لأذرع جنط أسود وحافة الإطار" width="600" height="750" loading="lazy">
+        </picture></div>
+        <figcaption><span class="num">01</span><h3>الجنط</h3><p>خمسة أذرع، ومركزٌ منحوتٌ من قطعة واحدة. لا براغي في المرأى.</p></figcaption>
+      </figure>
+      <figure class="card rv">
+        <div class="shot"><picture>
+          <img src="./img/det-2.jpg" alt="لقطة ماكرو لمصباح أمامي على خلفية سوداء" width="1200" height="800" loading="lazy">
+        </picture></div>
+        <figcaption><span class="num">02</span><h3>المصباح</h3><p>شعرةٌ من الضوء ترسم وجه السيارة قبل أن تراها.</p></figcaption>
+      </figure>
+      <figure class="card rv">
+        <div class="shot"><picture>
+          <img src="./img/det-3.jpg" alt="لقطة قريبة لشريط ضوء أحمر في مصباح خلفي" width="608" height="760" loading="lazy">
+        </picture></div>
+        <figcaption><span class="num">03</span><h3>المؤخّرة</h3><p>شريطٌ أحمر واحد، لا ينكسر ولا يتفرّع.</p></figcaption>
+      </figure>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sec model terra" id="terra">
-    <div class="wrap">
-      <p class="kicker reveal">الموديل الثاني</p>
-      <h2 class="modelname reveal">نَوى <span>تيرّا</span></h2>
-      <p class="body reveal">دفعٌ رباعي كهربائي. مساحة لسبعة، ثباتٌ على الرمل وعلى الطريق، ونفس الهدوء في كلّ سرعة.</p>
-      <dl class="specs reveal">
-        <div><dt>0–100 كم/س</dt><dd><b>4.4</b><i>ثانية</i></dd></div>
-        <div><dt>المدى</dt><dd><b>540</b><i>كم</i></dd></div>
-        <div><dt>المقاعد</dt><dd><b>7</b><i>مقاعد</i></dd></div>
-        <div><dt>الدفع</dt><dd><b>AWD</b><i>رباعي</i></dd></div>
-      </dl>
-    </div>
-  </section>
+<!-- 05 · الفئة الثانية -->
+<section class="photo" id="terra">
+  <figure class="plx" data-plx="90">
+    <picture>
+      <source media="(max-width:820px)" srcset="./img/m-p28487233.jpg">
+      <img src="./img/w-p28487233.jpg" alt="سيارة تسير ليلاً على طريق مبلول، ضوء مصابيحها على الأسفلت" width="1000" height="1500" loading="lazy">
+    </picture>
+  </figure>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="copy">
+    <p class="kicker rv">الفئة الثانية</p>
+    <h2 class="title rv">نَوى <em>تيرا</em></h2>
+    <p class="para rv">أربع دعائم، ومسافةٌ عن الأرض تمنحك المدينة كلها. نفس الخط، ونفس الهدوء، لكن بحجمٍ يملأ المرآة الخلفية للآخرين.</p>
+    <dl class="specs rv">
+      <div><dt>المحرّك</dt><dd>V6 · ٣٫٠ لتر</dd></div>
+      <div><dt>القوّة</dt><dd>٤٢٠ حصان</dd></div>
+      <div><dt>الدفع</dt><dd>رباعي</dd></div>
+      <div><dt>المقاعد</dt><dd>خمسة</dd></div>
+    </dl>
+  </div>
+</section>
 
-  <section class="sec colours" id="colours">
-    <div class="wrap">
-      <p class="kicker reveal">الطلاء</p>
-      <h2 class="small reveal">اختر اللون</h2>
-      <div class="swatches reveal" role="group" aria-label="ألوان الطلاء">
-        <button class="sw" data-paint="0x1d2a38" data-name="أزرق ليلي" style="--c:#101823" aria-pressed="false"><span></span>أزرق ليلي</button>
-        <button class="sw" data-paint="0x8d8676" data-name="رمال" style="--c:#8d8676" aria-pressed="true"><span></span>رمال</button>
-        <button class="sw" data-paint="0x4b5057" data-name="رمادي حجري" style="--c:#4b5057" aria-pressed="false"><span></span>رمادي حجري</button>
-        <button class="sw" data-paint="0xd9d5cc" data-name="عاجي" style="--c:#d9d5cc" aria-pressed="false"><span></span>عاجي</button>
-      </div>
-    </div>
-  </section>
+<!-- 06 · الألوان -->
+<section class="alwan" id="alwan">
+  <div class="wrap">
+    <p class="kicker rv">الألوان</p>
+    <h2 class="head rv">أربعة ألوان<br>لا تطلب الانتباه.</h2>
+    <ul class="swatches rv">
+      <li data-pick="1"><i style="--c:#0a0b0d"></i><b>أسود عميق</b><span>مطفي</span></li>
+      <li><i style="--c:#3a3d42"></i><b>جرافيت</b><span>معدني</span></li>
+      <li><i style="--c:#c9a35e"></i><b>نحاسي</b><span>لامع</span></li>
+      <li><i style="--c:#e8e2d6"></i><b>عاجي</b><span>مطفي</span></li>
+    </ul>
+  </div>
+</section>
 
-  <section class="sec quiet" id="quiet">
-    <div class="wrap narrow">
-      <p class="kicker reveal">الهدوء</p>
-      <h2 class="small reveal">بلا ضجيج</h2>
-      <p class="body reveal">لا محرّك يعلو صوته مع السرعة. مقصورة معزولة، تعليق يمتصّ الطريق، وإضاءة داخلية دافئة لا تُبهر العين.</p>
-    </div>
-  </section>
+<!-- 07 · هدوء -->
+<section class="sukoon" id="sukoon">
+  <div class="wrap">
+    <blockquote class="quote rv">«السيارة الجيّدة لا تصرخ. تُلاحَظ بعد أن تمرّ.»</blockquote>
+    <p class="by rv">— فريق التصميم، نَوى</p>
+  </div>
+</section>
 
-  <section class="sec order" id="order">
-    <div class="wrap">
-      <p class="kicker reveal">الطلب</p>
-      <h2 class="modelname reveal">ابدأ الطلب</h2>
-      <div class="orderbox reveal">
-        <div class="osum">
-          <div><span>الموديل</span><b id="osum-model">نَوى تيرّا</b></div>
-          <div><span>اللون</span><b id="osum-colour">أزرق ليلي</b></div>
-          <div><span>السعر يبدأ من</span><b id="osum-price">249,000 ر.س</b></div>
-        </div>
-        <div class="picks" role="group" aria-label="اختر الموديل">
-          <button class="pick" data-model="terra" aria-pressed="true">تيرّا</button>
-          <button class="pick" data-model="gt" aria-pressed="false">GT</button>
-        </div>
-        <a class="cta" id="wa" href="https://wa.me/201154873064" rel="noopener">اطلب عبر واتساب</a>
-        <p class="fine">نموذج تصميم لعلامة افتراضية. الأرقام والأسعار توضيحية.</p>
-      </div>
-    </div>
-  </section>
-
-  <footer class="foot">
-    <div class="wrap">
-      <p class="mark small">نَوى</p>
-      <p class="fine">علامة افتراضية صُنعت كنموذج تصميم. المحرّك ثلاثي الأبعاد مكتوب من الصفر: السيارتان والبيئة والإضاءة كلها بالكود، بلا أي موديل مُشترى أو محمّل.</p>
-      <p class="fine">الخطوط: Amiri وIBM Plex Sans Arabic برخصة SIL Open Font License 1.1 · محرّك العرض three.js برخصة MIT.</p>
-    </div>
-  </footer>
+<!-- 08 · تجربة -->
+<section class="talab" id="talab">
+  <div class="wrap">
+    <p class="kicker rv">تجربة القيادة</p>
+    <h2 class="head rv">ابدأ بمحادثة.</h2>
+    <p class="para rv">نفتح عدداً محدوداً من التجارب هذا الموسم. اكتب لنا على واتساب، ونتولّى الباقي.</p>
+    <a class="btn rv" href="https://wa.me/201154873064" rel="noopener">واتساب</a>
+  </div>
+</section>
 
 </main>
 
-<div class="loader" id="loader"><span>نَوى</span></div>
+<footer class="foot" id="foot">
+  <p class="mark2">نَوى</p>
+  <p class="tiny">تصوير: <a href="https://www.pexels.com/license/" rel="noopener">Pexels</a> — رخصة استخدام مجاني، لا تشترط ذكر المصدر. علامةٌ تخيّلية؛ الأرقام والنماذج للعرض فقط.</p>
+  <p class="tiny dim2">© ٢٠٢٦ نَوى</p>
+</footer>
+
 <script src="./app.js" defer></script>
 </body>
 </html>
